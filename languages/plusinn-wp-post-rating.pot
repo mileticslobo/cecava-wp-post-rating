@@ -1,0 +1,169 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Plusinn WP Post Rating 1.2.0\n"
+"POT-Creation-Date: 2024-05-07 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: codex-cli\n"
+
+#: plusinn-wp-post-rating.php
+msgid "Thanks! You already voted on this post."
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "Thanks for your feedback!"
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "Approval rating: %d%%"
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "Invalid request."
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "Post not found."
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "You already voted on this post."
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "Vote recorded. Thank you!"
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "Close contact form"
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "Helpful"
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "Not Helpful"
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "Send anonymous recommendation"
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "WP Post Rating Settings"
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "WP Post Rating"
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "Contact form (Contact Form 7)"
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "Paste any Contact Form 7 shortcode. It will render inside the popup modal under each post."
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "Contact Form 7 shortcode"
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "Example: [contact-form-7 id=\"123\" title=\"Post feedback\"]"
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "Save Settings"
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "Display settings"
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "Control where the rating widget appears."
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "Disable on categories"
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "No categories found."
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "The rating widget and votes will be disabled on posts assigned to any selected category."
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "Settings"
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "Vote Log"
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "Recent Votes"
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "Use this log to see who voted on your posts. Logged-in voters show their profile names; guests display a hashed reference."
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "Vote logging is not available yet. Reactivate the plugin to create the required database table."
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "Filter by Post ID"
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "Filter"
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "Clear filter"
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "No votes have been recorded yet."
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "Time"
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "Post"
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "Vote"
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "Voter"
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "Post #%d"
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+#, php-format
+msgid "Guest (%s)"
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "Unknown guest"
+msgstr ""
+
+#: plusinn-wp-post-rating.php
+msgid "Voting is disabled for this post."
+msgstr ""

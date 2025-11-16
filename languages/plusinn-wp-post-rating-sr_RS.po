@@ -1,0 +1,172 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Plusinn WP Post Rating 1.2.0\n"
+"POT-Creation-Date: 2024-05-07 00:00+0000\n"
+"PO-Revision-Date: 2024-05-07 00:00+0000\n"
+"Last-Translator: Codex <codex@example.com>\n"
+"Language-Team: Serbian\n"
+"Language: sr_RS\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: plusinn-wp-post-rating.php
+msgid "Thanks! You already voted on this post."
+msgstr "Хвала! Већ сте гласали на овом тексту."
+
+#: plusinn-wp-post-rating.php
+msgid "Thanks for your feedback!"
+msgstr "Хвала на повратним информацијама!"
+
+#: plusinn-wp-post-rating.php
+msgid "Approval rating: %d%%"
+msgstr "Стопа одобравања: %d%%"
+
+#: plusinn-wp-post-rating.php
+msgid "Invalid request."
+msgstr "Неисправан захтев."
+
+#: plusinn-wp-post-rating.php
+msgid "Post not found."
+msgstr "Текст није пронађен."
+
+#: plusinn-wp-post-rating.php
+msgid "You already voted on this post."
+msgstr "Већ сте гласали на овом тексту."
+
+#: plusinn-wp-post-rating.php
+msgid "Vote recorded. Thank you!"
+msgstr "Глас је забележен. Хвала!"
+
+#: plusinn-wp-post-rating.php
+msgid "Close contact form"
+msgstr "Затвори контакт форму"
+
+#: plusinn-wp-post-rating.php
+msgid "Helpful"
+msgstr "Корисно"
+
+#: plusinn-wp-post-rating.php
+msgid "Not Helpful"
+msgstr "Није корисно"
+
+#: plusinn-wp-post-rating.php
+msgid "Send anonymous recommendation"
+msgstr "Пошаљи анонимну препоруку"
+
+#: plusinn-wp-post-rating.php
+msgid "WP Post Rating Settings"
+msgstr "WP Post Rating подешавања"
+
+#: plusinn-wp-post-rating.php
+msgid "WP Post Rating"
+msgstr "WP Post Rating"
+
+#: plusinn-wp-post-rating.php
+msgid "Contact form (Contact Form 7)"
+msgstr "Контакт форма (Contact Form 7)"
+
+#: plusinn-wp-post-rating.php
+msgid "Paste any Contact Form 7 shortcode. It will render inside the popup modal under each post."
+msgstr "Налепите било који Contact Form 7 shortcode. Приказаће се у искачућем прозору испод сваког текста."
+
+#: plusinn-wp-post-rating.php
+msgid "Contact Form 7 shortcode"
+msgstr "Contact Form 7 shortcode"
+
+#: plusinn-wp-post-rating.php
+msgid "Example: [contact-form-7 id=\"123\" title=\"Post feedback\"]"
+msgstr "Пример: [contact-form-7 id=\"123\" title=\"Post feedback\"]"
+
+#: plusinn-wp-post-rating.php
+msgid "Save Settings"
+msgstr "Сачувај подешавања"
+
+#: plusinn-wp-post-rating.php
+msgid "Display settings"
+msgstr "Подешавања приказа"
+
+#: plusinn-wp-post-rating.php
+msgid "Control where the rating widget appears."
+msgstr "Контролишите где се виџет за оцењивање приказује."
+
+#: plusinn-wp-post-rating.php
+msgid "Disable on categories"
+msgstr "Искључи по категоријама"
+
+#: plusinn-wp-post-rating.php
+msgid "No categories found."
+msgstr "Нема пронађених категорија."
+
+#: plusinn-wp-post-rating.php
+msgid "The rating widget and votes will be disabled on posts assigned to any selected category."
+msgstr "Виџет и гласање ће бити искључени на текстовима који припадају изабраним категоријама."
+
+#: plusinn-wp-post-rating.php
+msgid "Settings"
+msgstr "Подешавања"
+
+#: plusinn-wp-post-rating.php
+msgid "Vote Log"
+msgstr "Лог гласова"
+
+#: plusinn-wp-post-rating.php
+msgid "Recent Votes"
+msgstr "Скорашњи гласови"
+
+#: plusinn-wp-post-rating.php
+msgid "Use this log to see who voted on your posts. Logged-in voters show their profile names; guests display a hashed reference."
+msgstr "Овај лог приказује ко је гласао на вашим текстовима. Пријављени корисници се приказују по имену, а гости као хеш идентификатор."
+
+#: plusinn-wp-post-rating.php
+msgid "Vote logging is not available yet. Reactivate the plugin to create the required database table."
+msgstr "Евиденција гласова још није доступна. Реактивирајте додатак да бисте направили потребну базу."
+
+#: plusinn-wp-post-rating.php
+msgid "Filter by Post ID"
+msgstr "Филтрирај по ID-ју текста"
+
+#: plusinn-wp-post-rating.php
+msgid "Filter"
+msgstr "Филтрирај"
+
+#: plusinn-wp-post-rating.php
+msgid "Clear filter"
+msgstr "Очисти филтер"
+
+#: plusinn-wp-post-rating.php
+msgid "No votes have been recorded yet."
+msgstr "Још нема забележених гласова."
+
+#: plusinn-wp-post-rating.php
+msgid "Time"
+msgstr "Време"
+
+#: plusinn-wp-post-rating.php
+msgid "Post"
+msgstr "Текст"
+
+#: plusinn-wp-post-rating.php
+msgid "Vote"
+msgstr "Глас"
+
+#: plusinn-wp-post-rating.php
+msgid "Voter"
+msgstr "Гласач"
+
+#: plusinn-wp-post-rating.php
+msgid "Post #%d"
+msgstr "Текст #%d"
+
+#: plusinn-wp-post-rating.php
+msgid "Guest (%s)"
+msgstr "Гост (%s)"
+
+#: plusinn-wp-post-rating.php
+msgid "Unknown guest"
+msgstr "Непознат гост"
+
+#: plusinn-wp-post-rating.php
+msgid "Voting is disabled for this post."
+msgstr "Гласање је искључено за овај текст."
