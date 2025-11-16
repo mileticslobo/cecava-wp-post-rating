@@ -4,6 +4,8 @@
  * Description: Adds thumbs-up / thumbs-down ratings with duplicate protection, shortcode support, and a popup contact form link.
  * Version: 1.2.0
  * Author: Plus Innovative
+ * License: GPLv2 or later
+ * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: plusinn-wp-post-rating
  * Domain Path: /languages
  */

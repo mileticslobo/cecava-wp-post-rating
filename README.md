@@ -50,3 +50,11 @@ Minimal CSS is included in `assets/css/wp-post-rating.css`. Override classes (pr
 - Logged-in users get their voted post IDs recorded in user meta `_wpr_voted_posts`.
 - Guests are limited with cookies named `wpr_vote_{postId}` lasting one year.
 - Text strings live under the `plusinn-wp-post-rating` text domain. A starter Serbian (`sr_RS`) translation is shipped and works with Cyrillic/Latin transliteration plugins.
+
+## Changelog
+
+- `1.0.0` – Initial release with thumbs up/down voting, shortcode support, duplicate protection, CF7 modal, and localization scaffolding.
+
+## License
+
+Released under the GNU General Public License v2.0 or later. See `LICENSE` for the full text.
